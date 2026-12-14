@@ -1,0 +1,9 @@
+scft done
+plainft done
+RESULT ctrl T1: 정답토큰정확도 38.7% | 문제완전정답 16/500 = 3.2%
+RESULT plainT8 T8: 정답토큰정확도 35.0% | 문제완전정답 9/500 = 1.8%
+RESULT plainT16 T16: 정답토큰정확도 35.0% | 문제완전정답 9/500 = 1.8%
+RESULT scT8asIs T8: 정답토큰정확도 34.8% | 문제완전정답 10/500 = 2.0%
+RESULT scT8sc T8sc: 정답토큰정확도 34.7% | 문제완전정답 10/500 = 2.0%
+RESULT scT16sc T16sc: 정답토큰정확도 34.4% | 문제완전정답 10/500 = 2.0%
+ALLDONE

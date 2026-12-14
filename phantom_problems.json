@@ -1,0 +1,246 @@
+{
+ "flippers": [
+  {
+   "idx": 0,
+   "q": "Start with 19. Step 1: Subtract 15 -> 4. Step 2: Subtract 3 -> 1. Which step number has the first wrong intermediate value? Answer 0 if all steps are correct.",
+   "gold": 0,
+   "traj": [
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "1"
+   ]
+  },
+  {
+   "idx": 20,
+   "q": "Start with 41. Step 1: Subtract 35 -> 6. Step 2: Multiply by 5 -> 30. Which step number has the first wrong intermediate value? Answer 0 if all steps are correct.",
+   "gold": 0,
+   "traj": [
+    "0",
+    "0",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1"
+   ]
+  },
+  {
+   "idx": 22,
+   "q": "Start with 28. Step 1: Subtract 22 -> 6. Step 2: Add 27 -> 33. Which step number has the first wrong intermediate value? Answer 0 if all steps are correct.",
+   "gold": 0,
+   "traj": [
+    "0",
+    "0",
+    "0",
+    "0",
+    "2",
+    "2",
+    "2",
+    "2"
+   ]
+  },
+  {
+   "idx": 27,
+   "q": "Start with 22. Step 1: Subtract 21 -> 1. Step 2: Subtract 1 -> 0. Which step number has the first wrong intermediate value? Answer 0 if all steps are correct.",
+   "gold": 0,
+   "traj": [
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "2",
+    "2"
+   ]
+  },
+  {
+   "idx": 29,
+   "q": "Start with 38. Step 1: Add 31 -> 69. Step 2: Subtract 33 -> 36. Which step number has the first wrong intermediate value? Answer 0 if all steps are correct.",
+   "gold": 0,
+   "traj": [
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "1"
+   ]
+  },
+  {
+   "idx": 34,
+   "q": "Start with 9. Step 1: Subtract 6 -> 3. Step 2: Subtract 1 -> 2. Which step number has the first wrong intermediate value? Answer 0 if all steps are correct.",
+   "gold": 0,
+   "traj": [
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "1",
+    "1"
+   ]
+  },
+  {
+   "idx": 36,
+   "q": "Start with 25. Step 1: Multiply by 5 -> 125. Step 2: Subtract 23 -> 102. Which step number has the first wrong intermediate value? Answer 0 if all steps are correct.",
+   "gold": 0,
+   "traj": [
+    "0",
+    "0",
+    "2",
+    "2",
+    "2",
+    "2",
+    "2",
+    "2"
+   ]
+  },
+  {
+   "idx": 43,
+   "q": "Start with 47. Step 1: Add 20 -> 67. Step 2: Subtract 25 -> 42. Which step number has the first wrong intermediate value? Answer 0 if all steps are correct.",
+   "gold": 0,
+   "traj": [
+    "0",
+    "0",
+    "2",
+    "2",
+    "2",
+    "2",
+    "2",
+    "2"
+   ]
+  }
+ ],
+ "controls": [
+  {
+   "idx": 3,
+   "q": "Start with 41. Step 1: Subtract 19 -> 22. Step 2: Multiply by 4 -> 88. Which step number has the first wrong intermediate value? Answer 0 if all steps are correct.",
+   "gold": 0,
+   "traj": [
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0"
+   ]
+  },
+  {
+   "idx": 7,
+   "q": "Start with 21. Step 1: Add 37 -> 58. Step 2: Subtract 6 -> 52. Which step number has the first wrong intermediate value? Answer 0 if all steps are correct.",
+   "gold": 0,
+   "traj": [
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0"
+   ]
+  },
+  {
+   "idx": 13,
+   "q": "Start with 8. Step 1: Subtract 3 -> 5. Step 2: Multiply by 5 -> 25. Which step number has the first wrong intermediate value? Answer 0 if all steps are correct.",
+   "gold": 0,
+   "traj": [
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0"
+   ]
+  },
+  {
+   "idx": 14,
+   "q": "Start with 23. Step 1: Multiply by 5 -> 115. Step 2: Multiply by 5 -> 575. Which step number has the first wrong intermediate value? Answer 0 if all steps are correct.",
+   "gold": 0,
+   "traj": [
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0"
+   ]
+  },
+  {
+   "idx": 15,
+   "q": "Start with 22. Step 1: Subtract 12 -> 10. Step 2: Multiply by 5 -> 50. Which step number has the first wrong intermediate value? Answer 0 if all steps are correct.",
+   "gold": 0,
+   "traj": [
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0"
+   ]
+  },
+  {
+   "idx": 16,
+   "q": "Start with 25. Step 1: Add 19 -> 44. Step 2: Subtract 20 -> 24. Which step number has the first wrong intermediate value? Answer 0 if all steps are correct.",
+   "gold": 0,
+   "traj": [
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0"
+   ]
+  },
+  {
+   "idx": 17,
+   "q": "Start with 40. Step 1: Multiply by 5 -> 200. Step 2: Multiply by 3 -> 600. Which step number has the first wrong intermediate value? Answer 0 if all steps are correct.",
+   "gold": 0,
+   "traj": [
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0"
+   ]
+  },
+  {
+   "idx": 19,
+   "q": "Start with 13. Step 1: Multiply by 2 -> 26. Step 2: Multiply by 4 -> 104. Which step number has the first wrong intermediate value? Answer 0 if all steps are correct.",
+   "gold": 0,
+   "traj": [
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,66 @@
+데이터 샤드 31개
+파라미터 111.1M
+{'step': 100, 'loss': 2.185, 'final': 2.238, 'bound': 2.157, 'halt': 0.022, 'tps': 3179, 'mem': 6.5}
+{'step': 200, 'loss': 6.818, 'final': 6.817, 'bound': 6.816, 'halt': 0.029, 'tps': 3231, 'mem': 6.5}
+{'step': 300, 'loss': 1.519, 'final': 1.568, 'bound': 1.493, 'halt': 0.016, 'tps': 3184, 'mem': 6.5}
+{'step': 400, 'loss': 6.423, 'final': 6.416, 'bound': 6.416, 'halt': 0.135, 'tps': 3229, 'mem': 6.5}
+{'step': 500, 'loss': 6.544, 'final': 6.539, 'bound': 6.524, 'halt': 0.336, 'tps': 3210, 'mem': 6.5}
+{'step': 600, 'loss': 6.306, 'final': 6.303, 'bound': 6.304, 'halt': 0.045, 'tps': 3213, 'mem': 6.5}
+{'step': 700, 'loss': 6.139, 'final': 6.14, 'bound': 6.134, 'halt': 0.076, 'tps': 3245, 'mem': 6.5}
+{'step': 800, 'loss': 6.821, 'final': 6.819, 'bound': 6.82, 'halt': 0.035, 'tps': 3265, 'mem': 6.5}
+{'step': 900, 'loss': 0.696, 'final': 0.697, 'bound': 0.696, 'halt': 0.001, 'tps': 3283, 'mem': 6.5}
+{'step': 1000, 'loss': 6.243, 'final': 6.242, 'bound': 6.24, 'halt': 0.044, 'tps': 3276, 'mem': 6.5}
+{'step': 1100, 'loss': 6.552, 'final': 6.507, 'bound': 6.511, 'halt': 0.869, 'tps': 3277, 'mem': 6.5}
+{'step': 1200, 'loss': 6.23, 'final': 6.237, 'bound': 6.226, 'halt': 0.015, 'tps': 3287, 'mem': 6.5}
+{'step': 1300, 'loss': 6.03, 'final': 6.038, 'bound': 6.025, 'halt': 0.041, 'tps': 3298, 'mem': 6.5}
+{'step': 1400, 'loss': 6.312, 'final': 6.24, 'bound': 6.234, 'halt': 1.52, 'tps': 3292, 'mem': 6.5}
+{'step': 1500, 'loss': 6.285, 'final': 6.263, 'bound': 6.253, 'halt': 0.575, 'tps': 3307, 'mem': 6.5}
+{'step': 1600, 'loss': 6.167, 'final': 6.18, 'bound': 6.161, 'halt': 0.028, 'tps': 3317, 'mem': 6.5}
+{'step': 1700, 'loss': 6.424, 'final': 6.419, 'bound': 6.421, 'halt': 0.085, 'tps': 3327, 'mem': 6.5}
+{'step': 1800, 'loss': 6.201, 'final': 6.199, 'bound': 6.187, 'halt': 0.222, 'tps': 3337, 'mem': 6.5}
+{'step': 1900, 'loss': 6.172, 'final': 6.132, 'bound': 6.131, 'halt': 0.806, 'tps': 3344, 'mem': 6.5}
+{'step': 2000, 'loss': 0.861, 'final': 0.869, 'bound': 0.858, 'halt': 0.001, 'tps': 3345, 'mem': 6.5}
+[eval step 2000] depth T1..T8: [6.52, 6.238, 6.165, 6.139, 6.127, 6.121, 6.118, 6.116] | post+final: 6.118
+{'step': 2100, 'loss': 5.652, 'final': 5.62, 'bound': 5.608, 'halt': 0.801, 'tps': 3351, 'mem': 6.8}
+{'step': 2200, 'loss': 6.031, 'final': 6.031, 'bound': 6.025, 'halt': 0.079, 'tps': 3356, 'mem': 6.8}
+{'step': 2300, 'loss': 5.962, 'final': 5.942, 'bound': 5.932, 'halt': 0.541, 'tps': 3357, 'mem': 6.8}
+{'step': 2400, 'loss': 6.299, 'final': 6.297, 'bound': 6.296, 'halt': 0.046, 'tps': 3351, 'mem': 6.8}
+{'step': 2500, 'loss': 6.062, 'final': 6.075, 'bound': 6.051, 'halt': 0.099, 'tps': 3359, 'mem': 6.8}
+{'step': 2600, 'loss': 6.189, 'final': 6.197, 'bound': 6.181, 'halt': 0.07, 'tps': 3355, 'mem': 6.8}
+{'step': 2700, 'loss': 5.664, 'final': 5.674, 'bound': 5.646, 'halt': 0.218, 'tps': 3355, 'mem': 6.8}
+{'step': 2800, 'loss': 5.707, 'final': 5.705, 'bound': 5.705, 'halt': 0.04, 'tps': 3354, 'mem': 6.8}
+{'step': 2900, 'loss': 6.05, 'final': 6.048, 'bound': 6.041, 'halt': 0.131, 'tps': 3355, 'mem': 6.8}
+{'step': 3000, 'loss': 0.661, 'final': 0.664, 'bound': 0.66, 'halt': 0.001, 'tps': 3358, 'mem': 6.8}
+{'step': 3100, 'loss': 5.836, 'final': 5.83, 'bound': 5.835, 'halt': 0.067, 'tps': 3364, 'mem': 6.8}
+{'step': 3200, 'loss': 5.995, 'final': 5.986, 'bound': 5.977, 'halt': 0.307, 'tps': 3365, 'mem': 6.8}
+{'step': 3300, 'loss': 5.852, 'final': 5.84, 'bound': 5.84, 'halt': 0.237, 'tps': 3365, 'mem': 6.8}
+{'step': 3400, 'loss': 5.773, 'final': 5.749, 'bound': 5.741, 'halt': 0.591, 'tps': 3363, 'mem': 6.8}
+{'step': 3500, 'loss': 5.917, 'final': 5.916, 'bound': 5.894, 'halt': 0.361, 'tps': 3371, 'mem': 6.8}
+{'step': 3600, 'loss': 6.021, 'final': 6.007, 'bound': 5.987, 'halt': 0.58, 'tps': 3376, 'mem': 6.8}
+{'step': 3700, 'loss': 5.74, 'final': 5.743, 'bound': 5.73, 'halt': 0.131, 'tps': 3381, 'mem': 6.8}
+{'step': 3800, 'loss': 0.564, 'final': 0.563, 'bound': 0.564, 'halt': 0.0, 'tps': 3386, 'mem': 6.8}
+{'step': 3900, 'loss': 5.727, 'final': 5.728, 'bound': 5.717, 'halt': 0.131, 'tps': 3385, 'mem': 6.8}
+{'step': 4000, 'loss': 0.68, 'final': 0.678, 'bound': 0.681, 'halt': 0.001, 'tps': 3391, 'mem': 6.8}
+[eval step 4000] depth T1..T8: [6.897, 6.325, 5.966, 5.807, 5.751, 5.731, 5.725, 5.723] | post+final: 5.725
+{'step': 4100, 'loss': 5.962, 'final': 5.957, 'bound': 5.941, 'halt': 0.337, 'tps': 3393, 'mem': 6.8}
+{'step': 4200, 'loss': 5.308, 'final': 5.28, 'bound': 5.279, 'halt': 0.565, 'tps': 3394, 'mem': 6.8}
+{'step': 4300, 'loss': 0.696, 'final': 0.693, 'bound': 0.697, 'halt': 0.001, 'tps': 3397, 'mem': 6.8}
+{'step': 4400, 'loss': 5.643, 'final': 5.631, 'bound': 5.639, 'halt': 0.126, 'tps': 3396, 'mem': 6.8}
+{'step': 4500, 'loss': 5.731, 'final': 5.741, 'bound': 5.724, 'halt': 0.058, 'tps': 3400, 'mem': 6.8}
+{'step': 4600, 'loss': 0.731, 'final': 0.728, 'bound': 0.735, 'halt': 0.0, 'tps': 3401, 'mem': 6.8}
+{'step': 4700, 'loss': 5.724, 'final': 5.724, 'bound': 5.721, 'halt': 0.049, 'tps': 3405, 'mem': 6.8}
+{'step': 4800, 'loss': 5.813, 'final': 5.788, 'bound': 5.767, 'halt': 0.811, 'tps': 3409, 'mem': 6.8}
+{'step': 4900, 'loss': 0.751, 'final': 0.746, 'bound': 0.756, 'halt': 0.0, 'tps': 3409, 'mem': 6.8}
+{'step': 5000, 'loss': 5.928, 'final': 5.927, 'bound': 5.926, 'halt': 0.022, 'tps': 3409, 'mem': 6.8}
+{'step': 5100, 'loss': 0.64, 'final': 0.64, 'bound': 0.64, 'halt': 0.001, 'tps': 3410, 'mem': 6.8}
+{'step': 5200, 'loss': 5.446, 'final': 5.433, 'bound': 5.435, 'halt': 0.232, 'tps': 3413, 'mem': 6.8}
+{'step': 5300, 'loss': 0.621, 'final': 0.623, 'bound': 0.621, 'halt': 0.0, 'tps': 3414, 'mem': 6.8}
+{'step': 5400, 'loss': 0.631, 'final': 0.632, 'bound': 0.63, 'halt': 0.001, 'tps': 3418, 'mem': 6.8}
+{'step': 5500, 'loss': 6.204, 'final': 6.179, 'bound': 6.164, 'halt': 0.732, 'tps': 3420, 'mem': 6.8}
+{'step': 5600, 'loss': 0.677, 'final': 0.685, 'bound': 0.674, 'halt': 0.001, 'tps': 3421, 'mem': 6.8}
+{'step': 5700, 'loss': 0.576, 'final': 0.574, 'bound': 0.576, 'halt': 0.001, 'tps': 3425, 'mem': 6.8}
+{'step': 5800, 'loss': 5.585, 'final': 5.523, 'bound': 5.511, 'halt': 1.392, 'tps': 3425, 'mem': 6.8}
+{'step': 5900, 'loss': 4.553, 'final': 4.557, 'bound': 4.506, 'halt': 0.676, 'tps': 3428, 'mem': 6.8}
+{'step': 6000, 'loss': 4.993, 'final': 4.951, 'bound': 4.958, 'halt': 0.755, 'tps': 3430, 'mem': 6.8}
+[eval step 6000] depth T1..T8: [6.822, 5.933, 5.356, 5.069, 4.948, 4.895, 4.87, 4.857] | post+final: 4.855
+DONE

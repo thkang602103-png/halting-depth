@@ -1,0 +1,2962 @@
+[
+ {
+  "per_depth": [
+   {
+    "depth": 1,
+    "digit": 0,
+    "digit_prob": 0.7666655778884888,
+    "digit_mass": 0.9979775277897716,
+    "top_token": "0"
+   },
+   {
+    "depth": 2,
+    "digit": 0,
+    "digit_prob": 0.7675866484642029,
+    "digit_mass": 0.9937749064993113,
+    "top_token": "0"
+   },
+   {
+    "depth": 3,
+    "digit": 0,
+    "digit_prob": 0.7400928735733032,
+    "digit_mass": 0.9890728714817669,
+    "top_token": "0"
+   },
+   {
+    "depth": 4,
+    "digit": 0,
+    "digit_prob": 0.7215676307678223,
+    "digit_mass": 0.9825775212957524,
+    "top_token": "0"
+   },
+   {
+    "depth": 5,
+    "digit": 0,
+    "digit_prob": 0.6971439719200134,
+    "digit_mass": 0.974258890375495,
+    "top_token": "0"
+   },
+   {
+    "depth": 6,
+    "digit": 0,
+    "digit_prob": 0.6838228106498718,
+    "digit_mass": 0.9675326246360783,
+    "top_token": "0"
+   },
+   {
+    "depth": 7,
+    "digit": 0,
+    "digit_prob": 0.6744476556777954,
+    "digit_mass": 0.9610471143387258,
+    "top_token": "0"
+   },
+   {
+    "depth": 8,
+    "digit": 0,
+    "digit_prob": 0.6697058081626892,
+    "digit_mass": 0.9546390764880925,
+    "top_token": "0"
+   }
+  ],
+  "rattle": [
+   60.25,
+   56.25,
+   55.75,
+   53.25,
+   50.0,
+   48.75,
+   49.0
+  ],
+  "seq_len": 90,
+  "gold": 0,
+  "L": 2,
+  "no_error": true,
+  "q": "Start with 9. Step 1: Multiply by 4 -> 36. Step 2: Subtract 7 -> 29. Which step "
+ },
+ {
+  "per_depth": [
+   {
+    "depth": 1,
+    "digit": 0,
+    "digit_prob": 0.9782770276069641,
+    "digit_mass": 0.9990721083458993,
+    "top_token": "0"
+   },
+   {
+    "depth": 2,
+    "digit": 0,
+    "digit_prob": 0.9666555523872375,
+    "digit_mass": 0.9961804608665261,
+    "top_token": "0"
+   },
+   {
+    "depth": 3,
+    "digit": 0,
+    "digit_prob": 0.9538965225219727,
+    "digit_mass": 0.9918265170781524,
+    "top_token": "0"
+   },
+   {
+    "depth": 4,
+    "digit": 0,
+    "digit_prob": 0.9375891089439392,
+    "digit_mass": 0.9848277176424745,
+    "top_token": "0"
+   },
+   {
+    "depth": 5,
+    "digit": 0,
+    "digit_prob": 0.925945520401001,
+    "digit_mass": 0.9788916295874515,
+    "top_token": "0"
+   },
+   {
+    "depth": 6,
+    "digit": 0,
+    "digit_prob": 0.9165242314338684,
+    "digit_mass": 0.9740146607800853,
+    "top_token": "0"
+   },
+   {
+    "depth": 7,
+    "digit": 0,
+    "digit_prob": 0.9076445698738098,
+    "digit_mass": 0.9683104884097702,
+    "top_token": "0"
+   },
+   {
+    "depth": 8,
+    "digit": 0,
+    "digit_prob": 0.8959181308746338,
+    "digit_mass": 0.9613163854810409,
+    "top_token": "0"
+   }
+  ],
+  "rattle": [
+   58.0,
+   55.75,
+   54.75,
+   49.75,
+   48.5,
+   48.25,
+   48.75
+  ],
+  "seq_len": 92,
+  "gold": 0,
+  "L": 2,
+  "no_error": true,
+  "q": "Start with 43. Step 1: Subtract 21 -> 22. Step 2: Multiply by 3 -> 66. Which ste"
+ },
+ {
+  "per_depth": [
+   {
+    "depth": 1,
+    "digit": 0,
+    "digit_prob": 0.9121578931808472,
+    "digit_mass": 0.9996811000301022,
+    "top_token": "0"
+   },
+   {
+    "depth": 2,
+    "digit": 0,
+    "digit_prob": 0.8971036672592163,
+    "digit_mass": 0.9986179842180718,
+    "top_token": "0"
+   },
+   {
+    "depth": 3,
+    "digit": 0,
+    "digit_prob": 0.8842440843582153,
+    "digit_mass": 0.9967353676875064,
+    "top_token": "0"
+   },
+   {
+    "depth": 4,
+    "digit": 0,
+    "digit_prob": 0.8741072416305542,
+    "digit_mass": 0.9946630385420576,
+    "top_token": "0"
+   },
+   {
+    "depth": 5,
+    "digit": 0,
+    "digit_prob": 0.863289475440979,
+    "digit_mass": 0.9926786144787911,
+    "top_token": "0"
+   },
+   {
+    "depth": 6,
+    "digit": 0,
+    "digit_prob": 0.8603731989860535,
+    "digit_mass": 0.9904932117133285,
+    "top_token": "0"
+   },
+   {
+    "depth": 7,
+    "digit": 0,
+    "digit_prob": 0.8501317501068115,
+    "digit_mass": 0.9878223618143238,
+    "top_token": "0"
+   },
+   {
+    "depth": 8,
+    "digit": 0,
+    "digit_prob": 0.8381234407424927,
+    "digit_mass": 0.983686110987037,
+    "top_token": "0"
+   }
+  ],
+  "rattle": [
+   63.75,
+   60.25,
+   56.25,
+   52.25,
+   52.75,
+   52.25,
+   55.5
+  ],
+  "seq_len": 93,
+  "gold": 0,
+  "L": 2,
+  "no_error": true,
+  "q": "Start with 16. Step 1: Add 40 -> 56. Step 2: Multiply by 4 -> 224. Which step nu"
+ },
+ {
+  "per_depth": [
+   {
+    "depth": 1,
+    "digit": 0,
+    "digit_prob": 0.7203060388565063,
+    "digit_mass": 0.9977704077755334,
+    "top_token": "0"
+   },
+   {
+    "depth": 2,
+    "digit": 0,
+    "digit_prob": 0.7122524380683899,
+    "digit_mass": 0.9937725925992709,
+    "top_token": "0"
+   },
+   {
+    "depth": 3,
+    "digit": 0,
+    "digit_prob": 0.6980018615722656,
+    "digit_mass": 0.9884699808317237,
+    "top_token": "0"
+   },
+   {
+    "depth": 4,
+    "digit": 0,
+    "digit_prob": 0.6797370314598083,
+    "digit_mass": 0.9829723304428626,
+    "top_token": "0"
+   },
+   {
+    "depth": 5,
+    "digit": 0,
+    "digit_prob": 0.6742458939552307,
+    "digit_mass": 0.9766209776862524,
+    "top_token": "0"
+   },
+   {
+    "depth": 6,
+    "digit": 0,
+    "digit_prob": 0.6567230820655823,
+    "digit_mass": 0.9703137596952729,
+    "top_token": "0"
+   },
+   {
+    "depth": 7,
+    "digit": 0,
+    "digit_prob": 0.6394033432006836,
+    "digit_mass": 0.964487326273229,
+    "top_token": "0"
+   },
+   {
+    "depth": 8,
+    "digit": 0,
+    "digit_prob": 0.6434388756752014,
+    "digit_mass": 0.9595437897951342,
+    "top_token": "0"
+   }
+  ],
+  "rattle": [
+   58.75,
+   56.0,
+   51.5,
+   50.5,
+   48.75,
+   47.5,
+   46.5
+  ],
+  "seq_len": 92,
+  "gold": 0,
+  "L": 2,
+  "no_error": true,
+  "q": "Start with 22. Step 1: Add 15 -> 37. Step 2: Subtract 11 -> 26. Which step numbe"
+ },
+ {
+  "per_depth": [
+   {
+    "depth": 1,
+    "digit": 0,
+    "digit_prob": 0.7483470439910889,
+    "digit_mass": 0.9979031087568728,
+    "top_token": "0"
+   },
+   {
+    "depth": 2,
+    "digit": 0,
+    "digit_prob": 0.7431050539016724,
+    "digit_mass": 0.9945806516625453,
+    "top_token": "0"
+   },
+   {
+    "depth": 3,
+    "digit": 0,
+    "digit_prob": 0.7299354076385498,
+    "digit_mass": 0.99148842105933,
+    "top_token": "0"
+   },
+   {
+    "depth": 4,
+    "digit": 0,
+    "digit_prob": 0.7203834652900696,
+    "digit_mass": 0.9875118133641081,
+    "top_token": "0"
+   },
+   {
+    "depth": 5,
+    "digit": 0,
+    "digit_prob": 0.6996111273765564,
+    "digit_mass": 0.982561788870953,
+    "top_token": "0"
+   },
+   {
+    "depth": 6,
+    "digit": 0,
+    "digit_prob": 0.6900798678398132,
+    "digit_mass": 0.9776909697684459,
+    "top_token": "0"
+   },
+   {
+    "depth": 7,
+    "digit": 0,
+    "digit_prob": 0.6847448348999023,
+    "digit_mass": 0.9724320851673838,
+    "top_token": "0"
+   },
+   {
+    "depth": 8,
+    "digit": 0,
+    "digit_prob": 0.6745548844337463,
+    "digit_mass": 0.9660903788171709,
+    "top_token": "0"
+   }
+  ],
+  "rattle": [
+   60.75,
+   56.0,
+   54.0,
+   55.5,
+   51.25,
+   52.0,
+   51.5
+  ],
+  "seq_len": 93,
+  "gold": 0,
+  "L": 2,
+  "no_error": true,
+  "q": "Start with 45. Step 1: Add 39 -> 84. Step 2: Multiply by 2 -> 168. Which step nu"
+ },
+ {
+  "per_depth": [
+   {
+    "depth": 1,
+    "digit": 0,
+    "digit_prob": 0.7514886260032654,
+    "digit_mass": 0.9979607881687116,
+    "top_token": "0"
+   },
+   {
+    "depth": 2,
+    "digit": 0,
+    "digit_prob": 0.7615208029747009,
+    "digit_mass": 0.9940409552073106,
+    "top_token": "0"
+   },
+   {
+    "depth": 3,
+    "digit": 0,
+    "digit_prob": 0.7521512508392334,
+    "digit_mass": 0.9888165486627258,
+    "top_token": "0"
+   },
+   {
+    "depth": 4,
+    "digit": 0,
+    "digit_prob": 0.738766074180603,
+    "digit_mass": 0.981351018010173,
+    "top_token": "0"
+   },
+   {
+    "depth": 5,
+    "digit": 0,
+    "digit_prob": 0.7272776961326599,
+    "digit_mass": 0.9740365295147058,
+    "top_token": "0"
+   },
+   {
+    "depth": 6,
+    "digit": 0,
+    "digit_prob": 0.7162325978279114,
+    "digit_mass": 0.9669025286566466,
+    "top_token": "0"
+   },
+   {
+    "depth": 7,
+    "digit": 0,
+    "digit_prob": 0.7053380608558655,
+    "digit_mass": 0.9601090487558395,
+    "top_token": "0"
+   },
+   {
+    "depth": 8,
+    "digit": 0,
+    "digit_prob": 0.6944681406021118,
+    "digit_mass": 0.9533473640913144,
+    "top_token": "0"
+   }
+  ],
+  "rattle": [
+   58.5,
+   55.75,
+   54.25,
+   50.75,
+   48.0,
+   47.75,
+   45.0
+  ],
+  "seq_len": 91,
+  "gold": 0,
+  "L": 2,
+  "no_error": true,
+  "q": "Start with 46. Step 1: Subtract 23 -> 23. Step 2: Subtract 6 -> 17. Which step n"
+ },
+ {
+  "per_depth": [
+   {
+    "depth": 1,
+    "digit": 0,
+    "digit_prob": 0.7904033660888672,
+    "digit_mass": 0.997694439967745,
+    "top_token": "0"
+   },
+   {
+    "depth": 2,
+    "digit": 0,
+    "digit_prob": 0.7746455669403076,
+    "digit_mass": 0.9925612225924851,
+    "top_token": "0"
+   },
+   {
+    "depth": 3,
+    "digit": 0,
+    "digit_prob": 0.7402609586715698,
+    "digit_mass": 0.9844364151649643,
+    "top_token": "0"
+   },
+   {
+    "depth": 4,
+    "digit": 0,
+    "digit_prob": 0.7320871949195862,
+    "digit_mass": 0.9759725998446811,
+    "top_token": "0"
+   },
+   {
+    "depth": 5,
+    "digit": 0,
+    "digit_prob": 0.7180600762367249,
+    "digit_mass": 0.9654900014575105,
+    "top_token": "0"
+   },
+   {
+    "depth": 6,
+    "digit": 0,
+    "digit_prob": 0.6965528130531311,
+    "digit_mass": 0.9538407819054555,
+    "top_token": "0"
+   },
+   {
+    "depth": 7,
+    "digit": 0,
+    "digit_prob": 0.6773674488067627,
+    "digit_mass": 0.944017069588881,
+    "top_token": "0"
+   },
+   {
+    "depth": 8,
+    "digit": 0,
+    "digit_prob": 0.6668087840080261,
+    "digit_mass": 0.9364724504994228,
+    "top_token": "0"
+   }
+  ],
+  "rattle": [
+   60.75,
+   57.25,
+   54.25,
+   54.25,
+   52.25,
+   52.0,
+   49.75
+  ],
+  "seq_len": 91,
+  "gold": 0,
+  "L": 2,
+  "no_error": true,
+  "q": "Start with 39. Step 1: Subtract 9 -> 30. Step 2: Add 31 -> 61. Which step number"
+ },
+ {
+  "per_depth": [
+   {
+    "depth": 1,
+    "digit": 0,
+    "digit_prob": 0.7154321074485779,
+    "digit_mass": 0.9994471151985636,
+    "top_token": "0"
+   },
+   {
+    "depth": 2,
+    "digit": 0,
+    "digit_prob": 0.7081222534179688,
+    "digit_mass": 0.9981135612470098,
+    "top_token": "0"
+   },
+   {
+    "depth": 3,
+    "digit": 0,
+    "digit_prob": 0.7160788178443909,
+    "digit_mass": 0.9966613472424797,
+    "top_token": "0"
+   },
+   {
+    "depth": 4,
+    "digit": 0,
+    "digit_prob": 0.712471067905426,
+    "digit_mass": 0.995109803872765,
+    "top_token": "0"
+   },
+   {
+    "depth": 5,
+    "digit": 0,
+    "digit_prob": 0.6973792910575867,
+    "digit_mass": 0.9930240857866011,
+    "top_token": "0"
+   },
+   {
+    "depth": 6,
+    "digit": 0,
+    "digit_prob": 0.6958520412445068,
+    "digit_mass": 0.9918791115196655,
+    "top_token": "0"
+   },
+   {
+    "depth": 7,
+    "digit": 0,
+    "digit_prob": 0.7059540152549744,
+    "digit_mass": 0.99059686640976,
+    "top_token": "0"
+   },
+   {
+    "depth": 8,
+    "digit": 0,
+    "digit_prob": 0.6917998790740967,
+    "digit_mass": 0.98937441612361,
+    "top_token": "0"
+   }
+  ],
+  "rattle": [
+   61.25,
+   58.5,
+   54.25,
+   53.25,
+   48.75,
+   48.5,
+   46.0
+  ],
+  "seq_len": 90,
+  "gold": 0,
+  "L": 2,
+  "no_error": true,
+  "q": "Start with 18. Step 1: Subtract 10 -> 8. Step 2: Add 9 -> 17. Which step number "
+ },
+ {
+  "per_depth": [
+   {
+    "depth": 1,
+    "digit": 0,
+    "digit_prob": 0.8719949722290039,
+    "digit_mass": 0.99708288248803,
+    "top_token": "0"
+   },
+   {
+    "depth": 2,
+    "digit": 0,
+    "digit_prob": 0.8443512916564941,
+    "digit_mass": 0.9900524627737468,
+    "top_token": "0"
+   },
+   {
+    "depth": 3,
+    "digit": 0,
+    "digit_prob": 0.8136462569236755,
+    "digit_mass": 0.9830325357033871,
+    "top_token": "0"
+   },
+   {
+    "depth": 4,
+    "digit": 0,
+    "digit_prob": 0.7998631000518799,
+    "digit_mass": 0.9757220688043162,
+    "top_token": "0"
+   },
+   {
+    "depth": 5,
+    "digit": 0,
+    "digit_prob": 0.7791084051132202,
+    "digit_mass": 0.9660677026258782,
+    "top_token": "0"
+   },
+   {
+    "depth": 6,
+    "digit": 0,
+    "digit_prob": 0.7560081481933594,
+    "digit_mass": 0.9557530104357284,
+    "top_token": "0"
+   },
+   {
+    "depth": 7,
+    "digit": 0,
+    "digit_prob": 0.731913149356842,
+    "digit_mass": 0.942950232536532,
+    "top_token": "0"
+   },
+   {
+    "depth": 8,
+    "digit": 0,
+    "digit_prob": 0.7220326662063599,
+    "digit_mass": 0.9336802256875671,
+    "top_token": "0"
+   }
+  ],
+  "rattle": [
+   58.25,
+   52.75,
+   51.5,
+   52.0,
+   50.5,
+   50.25,
+   48.75
+  ],
+  "seq_len": 91,
+  "gold": 0,
+  "L": 2,
+  "no_error": true,
+  "q": "Start with 44. Step 1: Subtract 25 -> 19. Step 2: Subtract 2 -> 17. Which step n"
+ },
+ {
+  "per_depth": [
+   {
+    "depth": 1,
+    "digit": 0,
+    "digit_prob": 0.7348843812942505,
+    "digit_mass": 0.9974217545677675,
+    "top_token": "0"
+   },
+   {
+    "depth": 2,
+    "digit": 0,
+    "digit_prob": 0.737123966217041,
+    "digit_mass": 0.9935848911118228,
+    "top_token": "0"
+   },
+   {
+    "depth": 3,
+    "digit": 0,
+    "digit_prob": 0.7260321378707886,
+    "digit_mass": 0.9891521993267816,
+    "top_token": "0"
+   },
+   {
+    "depth": 4,
+    "digit": 0,
+    "digit_prob": 0.7105786800384521,
+    "digit_mass": 0.9840753262105864,
+    "top_token": "0"
+   },
+   {
+    "depth": 5,
+    "digit": 0,
+    "digit_prob": 0.6939069628715515,
+    "digit_mass": 0.9792510739061981,
+    "top_token": "0"
+   },
+   {
+    "depth": 6,
+    "digit": 0,
+    "digit_prob": 0.6912474632263184,
+    "digit_mass": 0.9755710522294976,
+    "top_token": "0"
+   },
+   {
+    "depth": 7,
+    "digit": 0,
+    "digit_prob": 0.6855713725090027,
+    "digit_mass": 0.9700846453779377,
+    "top_token": "0"
+   },
+   {
+    "depth": 8,
+    "digit": 0,
+    "digit_prob": 0.6669943332672119,
+    "digit_mass": 0.9628040554816835,
+    "top_token": "0"
+   }
+  ],
+  "rattle": [
+   58.0,
+   54.0,
+   51.5,
+   48.75,
+   46.5,
+   46.25,
+   47.0
+  ],
+  "seq_len": 92,
+  "gold": 0,
+  "L": 2,
+  "no_error": true,
+  "q": "Start with 34. Step 1: Add 31 -> 65. Step 2: Subtract 17 -> 48. Which step numbe"
+ },
+ {
+  "per_depth": [
+   {
+    "depth": 1,
+    "digit": 2,
+    "digit_prob": 0.9994875192642212,
+    "digit_mass": 0.9999854574494975,
+    "top_token": "2"
+   },
+   {
+    "depth": 2,
+    "digit": 2,
+    "digit_prob": 0.9997349381446838,
+    "digit_mass": 0.999994601231947,
+    "top_token": "2"
+   },
+   {
+    "depth": 3,
+    "digit": 2,
+    "digit_prob": 0.9997009038925171,
+    "digit_mass": 0.9999877140730291,
+    "top_token": "2"
+   },
+   {
+    "depth": 4,
+    "digit": 2,
+    "digit_prob": 0.9996030926704407,
+    "digit_mass": 0.999931240066644,
+    "top_token": "2"
+   },
+   {
+    "depth": 5,
+    "digit": 2,
+    "digit_prob": 0.9989482760429382,
+    "digit_mass": 0.9994311055858134,
+    "top_token": "2"
+   },
+   {
+    "depth": 6,
+    "digit": 2,
+    "digit_prob": 0.995618462562561,
+    "digit_mass": 0.9962568925308801,
+    "top_token": "2"
+   },
+   {
+    "depth": 7,
+    "digit": 2,
+    "digit_prob": 0.9804853200912476,
+    "digit_mass": 0.9813177166764717,
+    "top_token": "2"
+   },
+   {
+    "depth": 8,
+    "digit": 2,
+    "digit_prob": 0.9292119741439819,
+    "digit_mass": 0.9302711253791358,
+    "top_token": "2"
+   }
+  ],
+  "rattle": [
+   145.0,
+   169.0,
+   198.0,
+   226.0,
+   253.0,
+   274.0,
+   292.0
+  ],
+  "seq_len": 91,
+  "gold": 2,
+  "L": 2,
+  "no_error": false,
+  "q": "Start with 40. Step 1: Subtract 35 -> 5. Step 2: Add 39 -> 45. Which step number"
+ },
+ {
+  "per_depth": [
+   {
+    "depth": 1,
+    "digit": 2,
+    "digit_prob": 0.9998308420181274,
+    "digit_mass": 0.9999956389639237,
+    "top_token": "2"
+   },
+   {
+    "depth": 2,
+    "digit": 2,
+    "digit_prob": 0.9998393058776855,
+    "digit_mass": 0.9999958387513033,
+    "top_token": "2"
+   },
+   {
+    "depth": 3,
+    "digit": 2,
+    "digit_prob": 0.9997448325157166,
+    "digit_mass": 0.9999726703232454,
+    "top_token": "2"
+   },
+   {
+    "depth": 4,
+    "digit": 2,
+    "digit_prob": 0.999219536781311,
+    "digit_mass": 0.9995590268783303,
+    "top_token": "2"
+   },
+   {
+    "depth": 5,
+    "digit": 2,
+    "digit_prob": 0.9940767288208008,
+    "digit_mass": 0.9945345629694202,
+    "top_token": "2"
+   },
+   {
+    "depth": 6,
+    "digit": 2,
+    "digit_prob": 0.9505055546760559,
+    "digit_mass": 0.9511785922236413,
+    "top_token": "2"
+   },
+   {
+    "depth": 7,
+    "digit": 2,
+    "digit_prob": 0.7357692718505859,
+    "digit_mass": 0.7365774319589491,
+    "top_token": "2"
+   },
+   {
+    "depth": 8,
+    "digit": 2,
+    "digit_prob": 0.3800692558288574,
+    "digit_mass": 0.3806895962516137,
+    "top_token": "2"
+   }
+  ],
+  "rattle": [
+   142.0,
+   170.0,
+   199.0,
+   227.0,
+   254.0,
+   278.0,
+   298.0
+  ],
+  "seq_len": 91,
+  "gold": 2,
+  "L": 2,
+  "no_error": false,
+  "q": "Start with 48. Step 1: Add 10 -> 58. Step 2: Add 6 -> 67. Which step number has "
+ },
+ {
+  "per_depth": [
+   {
+    "depth": 1,
+    "digit": 1,
+    "digit_prob": 0.9930370450019836,
+    "digit_mass": 0.9935663847456908,
+    "top_token": "1"
+   },
+   {
+    "depth": 2,
+    "digit": 1,
+    "digit_prob": 0.9977779984474182,
+    "digit_mass": 0.9979654113907372,
+    "top_token": "1"
+   },
+   {
+    "depth": 3,
+    "digit": 1,
+    "digit_prob": 0.9975307583808899,
+    "digit_mass": 0.997737012060611,
+    "top_token": "1"
+   },
+   {
+    "depth": 4,
+    "digit": 1,
+    "digit_prob": 0.9959883093833923,
+    "digit_mass": 0.9962702170572584,
+    "top_token": "1"
+   },
+   {
+    "depth": 5,
+    "digit": 1,
+    "digit_prob": 0.9929248094558716,
+    "digit_mass": 0.9933199691458867,
+    "top_token": "1"
+   },
+   {
+    "depth": 6,
+    "digit": 1,
+    "digit_prob": 0.9880280494689941,
+    "digit_mass": 0.9885492347145828,
+    "top_token": "1"
+   },
+   {
+    "depth": 7,
+    "digit": 1,
+    "digit_prob": 0.9786146879196167,
+    "digit_mass": 0.979361256309403,
+    "top_token": "1"
+   },
+   {
+    "depth": 8,
+    "digit": 1,
+    "digit_prob": 0.9650741815567017,
+    "digit_mass": 0.9659727722928437,
+    "top_token": "1"
+   }
+  ],
+  "rattle": [
+   114.0,
+   109.0,
+   107.0,
+   107.5,
+   109.0,
+   108.5,
+   112.5
+  ],
+  "seq_len": 92,
+  "gold": 1,
+  "L": 2,
+  "no_error": false,
+  "q": "Start with 11. Step 1: Add 15 -> 23. Step 2: Add 37 -> 63. Which step number has"
+ },
+ {
+  "per_depth": [
+   {
+    "depth": 1,
+    "digit": 1,
+    "digit_prob": 0.9994432330131531,
+    "digit_mass": 0.9995320715988782,
+    "top_token": "1"
+   },
+   {
+    "depth": 2,
+    "digit": 1,
+    "digit_prob": 0.9993795156478882,
+    "digit_mass": 0.9994245634158574,
+    "top_token": "1"
+   },
+   {
+    "depth": 3,
+    "digit": 1,
+    "digit_prob": 0.9991594552993774,
+    "digit_mass": 0.9992071314211444,
+    "top_token": "1"
+   },
+   {
+    "depth": 4,
+    "digit": 1,
+    "digit_prob": 0.9984002709388733,
+    "digit_mass": 0.9984684228608671,
+    "top_token": "1"
+   },
+   {
+    "depth": 5,
+    "digit": 1,
+    "digit_prob": 0.99726402759552,
+    "digit_mass": 0.9973510506320054,
+    "top_token": "1"
+   },
+   {
+    "depth": 6,
+    "digit": 1,
+    "digit_prob": 0.9951798915863037,
+    "digit_mass": 0.995291069484324,
+    "top_token": "1"
+   },
+   {
+    "depth": 7,
+    "digit": 1,
+    "digit_prob": 0.9909861087799072,
+    "digit_mass": 0.9911299865914316,
+    "top_token": "1"
+   },
+   {
+    "depth": 8,
+    "digit": 1,
+    "digit_prob": 0.9846087098121643,
+    "digit_mass": 0.984772995429239,
+    "top_token": "1"
+   }
+  ],
+  "rattle": [
+   125.0,
+   122.5,
+   124.5,
+   125.5,
+   129.0,
+   132.0,
+   138.0
+  ],
+  "seq_len": 92,
+  "gold": 1,
+  "L": 2,
+  "no_error": false,
+  "q": "Start with 48. Step 1: Multiply by 2 -> 95. Step 2: Add 8 -> 104. Which step num"
+ },
+ {
+  "per_depth": [
+   {
+    "depth": 1,
+    "digit": 2,
+    "digit_prob": 0.99907386302948,
+    "digit_mass": 0.9999975841332116,
+    "top_token": "2"
+   },
+   {
+    "depth": 2,
+    "digit": 2,
+    "digit_prob": 0.9992376565933228,
+    "digit_mass": 0.9999970352301943,
+    "top_token": "2"
+   },
+   {
+    "depth": 3,
+    "digit": 2,
+    "digit_prob": 0.999017596244812,
+    "digit_mass": 0.9999876584812455,
+    "top_token": "2"
+   },
+   {
+    "depth": 4,
+    "digit": 2,
+    "digit_prob": 0.9985232949256897,
+    "digit_mass": 0.999928126816485,
+    "top_token": "2"
+   },
+   {
+    "depth": 5,
+    "digit": 2,
+    "digit_prob": 0.9976930022239685,
+    "digit_mass": 0.9994998557016288,
+    "top_token": "2"
+   },
+   {
+    "depth": 6,
+    "digit": 2,
+    "digit_prob": 0.9944071769714355,
+    "digit_mass": 0.9967378686430948,
+    "top_token": "2"
+   },
+   {
+    "depth": 7,
+    "digit": 2,
+    "digit_prob": 0.9764713048934937,
+    "digit_mass": 0.9794650200708475,
+    "top_token": "2"
+   },
+   {
+    "depth": 8,
+    "digit": 2,
+    "digit_prob": 0.9071750044822693,
+    "digit_mass": 0.9107860119311226,
+    "top_token": "2"
+   }
+  ],
+  "rattle": [
+   141.0,
+   165.0,
+   188.0,
+   212.0,
+   236.0,
+   258.0,
+   280.0
+  ],
+  "seq_len": 91,
+  "gold": 2,
+  "L": 2,
+  "no_error": false,
+  "q": "Start with 7. Step 1: Add 14 -> 21. Step 2: Multiply by 4 -> 86. Which step numb"
+ },
+ {
+  "per_depth": [
+   {
+    "depth": 1,
+    "digit": 2,
+    "digit_prob": 0.9997832179069519,
+    "digit_mass": 0.99999890749109,
+    "top_token": "2"
+   },
+   {
+    "depth": 2,
+    "digit": 2,
+    "digit_prob": 0.9998682737350464,
+    "digit_mass": 0.9999981796463544,
+    "top_token": "2"
+   },
+   {
+    "depth": 3,
+    "digit": 2,
+    "digit_prob": 0.9998365640640259,
+    "digit_mass": 0.999992056763233,
+    "top_token": "2"
+   },
+   {
+    "depth": 4,
+    "digit": 2,
+    "digit_prob": 0.9996509552001953,
+    "digit_mass": 0.9999072055481975,
+    "top_token": "2"
+   },
+   {
+    "depth": 5,
+    "digit": 2,
+    "digit_prob": 0.9987452030181885,
+    "digit_mass": 0.9990844398865875,
+    "top_token": "2"
+   },
+   {
+    "depth": 6,
+    "digit": 2,
+    "digit_prob": 0.9910927414894104,
+    "digit_mass": 0.9916618706981808,
+    "top_token": "2"
+   },
+   {
+    "depth": 7,
+    "digit": 2,
+    "digit_prob": 0.9499918818473816,
+    "digit_mass": 0.9507421763589718,
+    "top_token": "2"
+   },
+   {
+    "depth": 8,
+    "digit": 2,
+    "digit_prob": 0.804669201374054,
+    "digit_mass": 0.8055010959626543,
+    "top_token": "2"
+   }
+  ],
+  "rattle": [
+   147.0,
+   172.0,
+   197.0,
+   224.0,
+   250.0,
+   272.0,
+   294.0
+  ],
+  "seq_len": 95,
+  "gold": 2,
+  "L": 2,
+  "no_error": false,
+  "q": "Start with 49. Step 1: Multiply by 5 -> 245. Step 2: Multiply by 5 -> 1227. Whic"
+ },
+ {
+  "per_depth": [
+   {
+    "depth": 1,
+    "digit": 2,
+    "digit_prob": 0.9993724226951599,
+    "digit_mass": 0.9999943190815657,
+    "top_token": "2"
+   },
+   {
+    "depth": 2,
+    "digit": 2,
+    "digit_prob": 0.9992294311523438,
+    "digit_mass": 0.9999912474787038,
+    "top_token": "2"
+   },
+   {
+    "depth": 3,
+    "digit": 2,
+    "digit_prob": 0.9988930821418762,
+    "digit_mass": 0.9999796959667719,
+    "top_token": "2"
+   },
+   {
+    "depth": 4,
+    "digit": 2,
+    "digit_prob": 0.9983135461807251,
+    "digit_mass": 0.9998922314076708,
+    "top_token": "2"
+   },
+   {
+    "depth": 5,
+    "digit": 2,
+    "digit_prob": 0.9964410662651062,
+    "digit_mass": 0.9987511138662057,
+    "top_token": "2"
+   },
+   {
+    "depth": 6,
+    "digit": 2,
+    "digit_prob": 0.9829371571540833,
+    "digit_mass": 0.9859253788138176,
+    "top_token": "2"
+   },
+   {
+    "depth": 7,
+    "digit": 2,
+    "digit_prob": 0.8975585103034973,
+    "digit_mass": 0.9016060545325217,
+    "top_token": "2"
+   },
+   {
+    "depth": 8,
+    "digit": 2,
+    "digit_prob": 0.6210293769836426,
+    "digit_mass": 0.6247417053536992,
+    "top_token": "2"
+   }
+  ],
+  "rattle": [
+   130.0,
+   154.0,
+   181.0,
+   215.0,
+   247.0,
+   276.0,
+   300.0
+  ],
+  "seq_len": 89,
+  "gold": 2,
+  "L": 2,
+  "no_error": false,
+  "q": "Start with 8. Step 1: Subtract 1 -> 7. Step 2: Add 26 -> 34. Which step number h"
+ },
+ {
+  "per_depth": [
+   {
+    "depth": 1,
+    "digit": 1,
+    "digit_prob": 0.5256731510162354,
+    "digit_mass": 0.9964196297805756,
+    "top_token": "1"
+   },
+   {
+    "depth": 2,
+    "digit": 1,
+    "digit_prob": 0.5301627516746521,
+    "digit_mass": 0.9929440039413748,
+    "top_token": "1"
+   },
+   {
+    "depth": 3,
+    "digit": 1,
+    "digit_prob": 0.543114185333252,
+    "digit_mass": 0.9880360153183574,
+    "top_token": "1"
+   },
+   {
+    "depth": 4,
+    "digit": 1,
+    "digit_prob": 0.554707407951355,
+    "digit_mass": 0.982652538921684,
+    "top_token": "1"
+   },
+   {
+    "depth": 5,
+    "digit": 1,
+    "digit_prob": 0.5481687188148499,
+    "digit_mass": 0.9766846545389853,
+    "top_token": "1"
+   },
+   {
+    "depth": 6,
+    "digit": 1,
+    "digit_prob": 0.544176459312439,
+    "digit_mass": 0.9704080642841291,
+    "top_token": "1"
+   },
+   {
+    "depth": 7,
+    "digit": 1,
+    "digit_prob": 0.549310564994812,
+    "digit_mass": 0.9616184852347942,
+    "top_token": "1"
+   },
+   {
+    "depth": 8,
+    "digit": 1,
+    "digit_prob": 0.5271005034446716,
+    "digit_mass": 0.9529022757487837,
+    "top_token": "1"
+   }
+  ],
+  "rattle": [
+   70.5,
+   63.0,
+   59.5,
+   60.0,
+   58.75,
+   58.25,
+   55.5
+  ],
+  "seq_len": 88,
+  "gold": 1,
+  "L": 2,
+  "no_error": false,
+  "q": "Start with 12. Step 1: Subtract 7 -> 7. Step 2: Subtract 2 -> 3. Which step numb"
+ },
+ {
+  "per_depth": [
+   {
+    "depth": 1,
+    "digit": 1,
+    "digit_prob": 0.9993914365768433,
+    "digit_mass": 0.9996718308595973,
+    "top_token": "1"
+   },
+   {
+    "depth": 2,
+    "digit": 1,
+    "digit_prob": 0.9995875954627991,
+    "digit_mass": 0.9997257710848544,
+    "top_token": "1"
+   },
+   {
+    "depth": 3,
+    "digit": 1,
+    "digit_prob": 0.9994487166404724,
+    "digit_mass": 0.9995865158236938,
+    "top_token": "1"
+   },
+   {
+    "depth": 4,
+    "digit": 1,
+    "digit_prob": 0.9991113543510437,
+    "digit_mass": 0.9992783899645019,
+    "top_token": "1"
+   },
+   {
+    "depth": 5,
+    "digit": 1,
+    "digit_prob": 0.998393714427948,
+    "digit_mass": 0.9986153522017958,
+    "top_token": "1"
+   },
+   {
+    "depth": 6,
+    "digit": 1,
+    "digit_prob": 0.9975173473358154,
+    "digit_mass": 0.9977891919302238,
+    "top_token": "1"
+   },
+   {
+    "depth": 7,
+    "digit": 1,
+    "digit_prob": 0.9958992600440979,
+    "digit_mass": 0.9962321623218031,
+    "top_token": "1"
+   },
+   {
+    "depth": 8,
+    "digit": 1,
+    "digit_prob": 0.9931901097297668,
+    "digit_mass": 0.9936120153456613,
+    "top_token": "1"
+   }
+  ],
+  "rattle": [
+   112.5,
+   105.5,
+   103.0,
+   103.5,
+   105.0,
+   105.0,
+   109.0
+  ],
+  "seq_len": 92,
+  "gold": 1,
+  "L": 2,
+  "no_error": false,
+  "q": "Start with 11. Step 1: Add 30 -> 38. Step 2: Subtract 24 -> 17. Which step numbe"
+ },
+ {
+  "per_depth": [
+   {
+    "depth": 1,
+    "digit": 2,
+    "digit_prob": 0.9985634684562683,
+    "digit_mass": 0.9999962241522553,
+    "top_token": "2"
+   },
+   {
+    "depth": 2,
+    "digit": 2,
+    "digit_prob": 0.9987819790840149,
+    "digit_mass": 0.9999925066288995,
+    "top_token": "2"
+   },
+   {
+    "depth": 3,
+    "digit": 2,
+    "digit_prob": 0.9986244440078735,
+    "digit_mass": 0.999984408991935,
+    "top_token": "2"
+   },
+   {
+    "depth": 4,
+    "digit": 2,
+    "digit_prob": 0.9986181259155273,
+    "digit_mass": 0.9999736323139103,
+    "top_token": "2"
+   },
+   {
+    "depth": 5,
+    "digit": 2,
+    "digit_prob": 0.9984332919120789,
+    "digit_mass": 0.9999647772151832,
+    "top_token": "2"
+   },
+   {
+    "depth": 6,
+    "digit": 2,
+    "digit_prob": 0.9984155893325806,
+    "digit_mass": 0.9999498815326859,
+    "top_token": "2"
+   },
+   {
+    "depth": 7,
+    "digit": 2,
+    "digit_prob": 0.9981868863105774,
+    "digit_mass": 0.9999252273899657,
+    "top_token": "2"
+   },
+   {
+    "depth": 8,
+    "digit": 2,
+    "digit_prob": 0.9978809952735901,
+    "digit_mass": 0.99985367032059,
+    "top_token": "2"
+   }
+  ],
+  "rattle": [
+   125.5,
+   131.0,
+   138.0,
+   148.0,
+   162.0,
+   175.0,
+   190.0
+  ],
+  "seq_len": 93,
+  "gold": 2,
+  "L": 2,
+  "no_error": false,
+  "q": "Start with 38. Step 1: Add 17 -> 55. Step 2: Multiply by 3 -> 168. Which step nu"
+ },
+ {
+  "per_depth": [
+   {
+    "depth": 1,
+    "digit": 0,
+    "digit_prob": 0.9112597703933716,
+    "digit_mass": 0.9985240653331857,
+    "top_token": "0"
+   },
+   {
+    "depth": 2,
+    "digit": 0,
+    "digit_prob": 0.897476315498352,
+    "digit_mass": 0.9940259515715297,
+    "top_token": "0"
+   },
+   {
+    "depth": 3,
+    "digit": 0,
+    "digit_prob": 0.8832212686538696,
+    "digit_mass": 0.9871239013737068,
+    "top_token": "0"
+   },
+   {
+    "depth": 4,
+    "digit": 0,
+    "digit_prob": 0.8738900423049927,
+    "digit_mass": 0.9796012841979973,
+    "top_token": "0"
+   },
+   {
+    "depth": 5,
+    "digit": 0,
+    "digit_prob": 0.8583056926727295,
+    "digit_mass": 0.9677344337105751,
+    "top_token": "0"
+   },
+   {
+    "depth": 6,
+    "digit": 0,
+    "digit_prob": 0.8429924845695496,
+    "digit_mass": 0.9562797163962387,
+    "top_token": "0"
+   },
+   {
+    "depth": 7,
+    "digit": 0,
+    "digit_prob": 0.8341475129127502,
+    "digit_mass": 0.9476424115127884,
+    "top_token": "0"
+   },
+   {
+    "depth": 8,
+    "digit": 0,
+    "digit_prob": 0.8229418992996216,
+    "digit_mass": 0.938299159577582,
+    "top_token": "0"
+   }
+  ],
+  "rattle": [
+   61.25,
+   56.5,
+   52.75,
+   53.5,
+   49.75,
+   47.0,
+   47.5
+  ],
+  "seq_len": 176,
+  "gold": 0,
+  "L": 8,
+  "no_error": true,
+  "q": "Start with 50. Step 1: Add 13 -> 63. Step 2: Multiply by 3 -> 189. Step 3: Add 1"
+ },
+ {
+  "per_depth": [
+   {
+    "depth": 1,
+    "digit": 0,
+    "digit_prob": 0.9168543815612793,
+    "digit_mass": 0.9997692516735697,
+    "top_token": "0"
+   },
+   {
+    "depth": 2,
+    "digit": 0,
+    "digit_prob": 0.9052764773368835,
+    "digit_mass": 0.9987420474863029,
+    "top_token": "0"
+   },
+   {
+    "depth": 3,
+    "digit": 0,
+    "digit_prob": 0.9010555148124695,
+    "digit_mass": 0.9975289334324771,
+    "top_token": "0"
+   },
+   {
+    "depth": 4,
+    "digit": 0,
+    "digit_prob": 0.8896036148071289,
+    "digit_mass": 0.9955980702216038,
+    "top_token": "0"
+   },
+   {
+    "depth": 5,
+    "digit": 0,
+    "digit_prob": 0.8792738318443298,
+    "digit_mass": 0.9931742260814644,
+    "top_token": "0"
+   },
+   {
+    "depth": 6,
+    "digit": 0,
+    "digit_prob": 0.8712415099143982,
+    "digit_mass": 0.9906344948831247,
+    "top_token": "0"
+   },
+   {
+    "depth": 7,
+    "digit": 0,
+    "digit_prob": 0.8613038659095764,
+    "digit_mass": 0.9874416001839563,
+    "top_token": "0"
+   },
+   {
+    "depth": 8,
+    "digit": 0,
+    "digit_prob": 0.8545566201210022,
+    "digit_mass": 0.9838435586134437,
+    "top_token": "0"
+   }
+  ],
+  "rattle": [
+   59.5,
+   52.75,
+   51.75,
+   50.0,
+   49.0,
+   48.75,
+   47.75
+  ],
+  "seq_len": 173,
+  "gold": 0,
+  "L": 8,
+  "no_error": true,
+  "q": "Start with 47. Step 1: Add 1 -> 48. Step 2: Subtract 27 -> 21. Step 3: Multiply "
+ },
+ {
+  "per_depth": [
+   {
+    "depth": 1,
+    "digit": 0,
+    "digit_prob": 0.9285269975662231,
+    "digit_mass": 0.998269698349759,
+    "top_token": "0"
+   },
+   {
+    "depth": 2,
+    "digit": 0,
+    "digit_prob": 0.9112406373023987,
+    "digit_mass": 0.9956095198285766,
+    "top_token": "0"
+   },
+   {
+    "depth": 3,
+    "digit": 0,
+    "digit_prob": 0.9089040160179138,
+    "digit_mass": 0.9942824523313902,
+    "top_token": "0"
+   },
+   {
+    "depth": 4,
+    "digit": 0,
+    "digit_prob": 0.8994600176811218,
+    "digit_mass": 0.9921746882027946,
+    "top_token": "0"
+   },
+   {
+    "depth": 5,
+    "digit": 0,
+    "digit_prob": 0.8836214542388916,
+    "digit_mass": 0.9883419434190728,
+    "top_token": "0"
+   },
+   {
+    "depth": 6,
+    "digit": 0,
+    "digit_prob": 0.8712929487228394,
+    "digit_mass": 0.9837193358689547,
+    "top_token": "0"
+   },
+   {
+    "depth": 7,
+    "digit": 0,
+    "digit_prob": 0.8654577136039734,
+    "digit_mass": 0.9797524985624477,
+    "top_token": "0"
+   },
+   {
+    "depth": 8,
+    "digit": 0,
+    "digit_prob": 0.8548421859741211,
+    "digit_mass": 0.9750322591280565,
+    "top_token": "0"
+   }
+  ],
+  "rattle": [
+   62.0,
+   56.25,
+   52.5,
+   52.75,
+   52.75,
+   52.0,
+   51.25
+  ],
+  "seq_len": 175,
+  "gold": 0,
+  "L": 8,
+  "no_error": true,
+  "q": "Start with 48. Step 1: Subtract 38 -> 10. Step 2: Multiply by 3 -> 30. Step 3: M"
+ },
+ {
+  "per_depth": [
+   {
+    "depth": 1,
+    "digit": 0,
+    "digit_prob": 0.9346529841423035,
+    "digit_mass": 0.9993130007205764,
+    "top_token": "0"
+   },
+   {
+    "depth": 2,
+    "digit": 0,
+    "digit_prob": 0.9161255359649658,
+    "digit_mass": 0.9978350776655134,
+    "top_token": "0"
+   },
+   {
+    "depth": 3,
+    "digit": 0,
+    "digit_prob": 0.9021434783935547,
+    "digit_mass": 0.9963945176277775,
+    "top_token": "0"
+   },
+   {
+    "depth": 4,
+    "digit": 0,
+    "digit_prob": 0.8955469727516174,
+    "digit_mass": 0.9949801907350775,
+    "top_token": "0"
+   },
+   {
+    "depth": 5,
+    "digit": 0,
+    "digit_prob": 0.8826095461845398,
+    "digit_mass": 0.9927865918725729,
+    "top_token": "0"
+   },
+   {
+    "depth": 6,
+    "digit": 0,
+    "digit_prob": 0.8718680739402771,
+    "digit_mass": 0.9897964858682826,
+    "top_token": "0"
+   },
+   {
+    "depth": 7,
+    "digit": 0,
+    "digit_prob": 0.8542223572731018,
+    "digit_mass": 0.9858775641187094,
+    "top_token": "0"
+   },
+   {
+    "depth": 8,
+    "digit": 0,
+    "digit_prob": 0.851745069026947,
+    "digit_mass": 0.9831522310269065,
+    "top_token": "0"
+   }
+  ],
+  "rattle": [
+   64.0,
+   58.75,
+   54.5,
+   55.0,
+   56.0,
+   55.0,
+   53.25
+  ],
+  "seq_len": 176,
+  "gold": 0,
+  "L": 8,
+  "no_error": true,
+  "q": "Start with 25. Step 1: Subtract 15 -> 10. Step 2: Add 27 -> 37. Step 3: Add 36 -"
+ },
+ {
+  "per_depth": [
+   {
+    "depth": 1,
+    "digit": 0,
+    "digit_prob": 0.9820244312286377,
+    "digit_mass": 0.999906093124082,
+    "top_token": "0"
+   },
+   {
+    "depth": 2,
+    "digit": 0,
+    "digit_prob": 0.9731798768043518,
+    "digit_mass": 0.9988999989473086,
+    "top_token": "0"
+   },
+   {
+    "depth": 3,
+    "digit": 0,
+    "digit_prob": 0.968343198299408,
+    "digit_mass": 0.9977561496270937,
+    "top_token": "0"
+   },
+   {
+    "depth": 4,
+    "digit": 0,
+    "digit_prob": 0.9598050713539124,
+    "digit_mass": 0.9963241117802681,
+    "top_token": "0"
+   },
+   {
+    "depth": 5,
+    "digit": 0,
+    "digit_prob": 0.9522654414176941,
+    "digit_mass": 0.9946929924772121,
+    "top_token": "0"
+   },
+   {
+    "depth": 6,
+    "digit": 0,
+    "digit_prob": 0.9422378540039062,
+    "digit_mass": 0.9924250387848588,
+    "top_token": "0"
+   },
+   {
+    "depth": 7,
+    "digit": 0,
+    "digit_prob": 0.9306269288063049,
+    "digit_mass": 0.9899047652143054,
+    "top_token": "0"
+   },
+   {
+    "depth": 8,
+    "digit": 0,
+    "digit_prob": 0.9225597381591797,
+    "digit_mass": 0.9872509691340383,
+    "top_token": "0"
+   }
+  ],
+  "rattle": [
+   61.0,
+   53.0,
+   51.0,
+   48.5,
+   51.0,
+   49.0,
+   48.5
+  ],
+  "seq_len": 169,
+  "gold": 0,
+  "L": 8,
+  "no_error": true,
+  "q": "Start with 49. Step 1: Add 7 -> 56. Step 2: Subtract 26 -> 30. Step 3: Multiply "
+ },
+ {
+  "per_depth": [
+   {
+    "depth": 1,
+    "digit": 0,
+    "digit_prob": 0.9825677275657654,
+    "digit_mass": 0.9998662223733845,
+    "top_token": "0"
+   },
+   {
+    "depth": 2,
+    "digit": 0,
+    "digit_prob": 0.9709671139717102,
+    "digit_mass": 0.9989852568687638,
+    "top_token": "0"
+   },
+   {
+    "depth": 3,
+    "digit": 0,
+    "digit_prob": 0.9657437801361084,
+    "digit_mass": 0.9981668934415211,
+    "top_token": "0"
+   },
+   {
+    "depth": 4,
+    "digit": 0,
+    "digit_prob": 0.9550257325172424,
+    "digit_mass": 0.9967802849714644,
+    "top_token": "0"
+   },
+   {
+    "depth": 5,
+    "digit": 0,
+    "digit_prob": 0.9468892216682434,
+    "digit_mass": 0.995127574307844,
+    "top_token": "0"
+   },
+   {
+    "depth": 6,
+    "digit": 0,
+    "digit_prob": 0.9387556910514832,
+    "digit_mass": 0.9934166224411456,
+    "top_token": "0"
+   },
+   {
+    "depth": 7,
+    "digit": 0,
+    "digit_prob": 0.9305428862571716,
+    "digit_mass": 0.991690458409721,
+    "top_token": "0"
+   },
+   {
+    "depth": 8,
+    "digit": 0,
+    "digit_prob": 0.9209946393966675,
+    "digit_mass": 0.9893327425525058,
+    "top_token": "0"
+   }
+  ],
+  "rattle": [
+   60.5,
+   53.25,
+   52.25,
+   50.75,
+   48.5,
+   47.75,
+   47.25
+  ],
+  "seq_len": 172,
+  "gold": 0,
+  "L": 8,
+  "no_error": true,
+  "q": "Start with 26. Step 1: Subtract 23 -> 3. Step 2: Add 22 -> 25. Step 3: Multiply "
+ },
+ {
+  "per_depth": [
+   {
+    "depth": 1,
+    "digit": 0,
+    "digit_prob": 0.9236702919006348,
+    "digit_mass": 0.9986897679336835,
+    "top_token": "0"
+   },
+   {
+    "depth": 2,
+    "digit": 0,
+    "digit_prob": 0.905100405216217,
+    "digit_mass": 0.9963099464366678,
+    "top_token": "0"
+   },
+   {
+    "depth": 3,
+    "digit": 0,
+    "digit_prob": 0.8934451341629028,
+    "digit_mass": 0.9935702921357006,
+    "top_token": "0"
+   },
+   {
+    "depth": 4,
+    "digit": 0,
+    "digit_prob": 0.8840224146842957,
+    "digit_mass": 0.9902079274179414,
+    "top_token": "0"
+   },
+   {
+    "depth": 5,
+    "digit": 0,
+    "digit_prob": 0.869464099407196,
+    "digit_mass": 0.9852551795192994,
+    "top_token": "0"
+   },
+   {
+    "depth": 6,
+    "digit": 0,
+    "digit_prob": 0.8553171157836914,
+    "digit_mass": 0.9794859102112241,
+    "top_token": "0"
+   },
+   {
+    "depth": 7,
+    "digit": 0,
+    "digit_prob": 0.8518374562263489,
+    "digit_mass": 0.9757132112281397,
+    "top_token": "0"
+   },
+   {
+    "depth": 8,
+    "digit": 0,
+    "digit_prob": 0.8371180891990662,
+    "digit_mass": 0.9697124400991015,
+    "top_token": "0"
+   }
+  ],
+  "rattle": [
+   61.25,
+   56.0,
+   54.5,
+   53.25,
+   52.0,
+   49.25,
+   47.75
+  ],
+  "seq_len": 174,
+  "gold": 0,
+  "L": 8,
+  "no_error": true,
+  "q": "Start with 20. Step 1: Add 20 -> 40. Step 2: Add 34 -> 74. Step 3: Multiply by 2"
+ },
+ {
+  "per_depth": [
+   {
+    "depth": 1,
+    "digit": 0,
+    "digit_prob": 0.9812677502632141,
+    "digit_mass": 0.9998458165609918,
+    "top_token": "0"
+   },
+   {
+    "depth": 2,
+    "digit": 0,
+    "digit_prob": 0.9719569683074951,
+    "digit_mass": 0.9989877150583197,
+    "top_token": "0"
+   },
+   {
+    "depth": 3,
+    "digit": 0,
+    "digit_prob": 0.9641819000244141,
+    "digit_mass": 0.9981762376701226,
+    "top_token": "0"
+   },
+   {
+    "depth": 4,
+    "digit": 0,
+    "digit_prob": 0.9618600010871887,
+    "digit_mass": 0.9974936598046042,
+    "top_token": "0"
+   },
+   {
+    "depth": 5,
+    "digit": 0,
+    "digit_prob": 0.957514762878418,
+    "digit_mass": 0.996417392649164,
+    "top_token": "0"
+   },
+   {
+    "depth": 6,
+    "digit": 0,
+    "digit_prob": 0.9498952031135559,
+    "digit_mass": 0.9949793510386371,
+    "top_token": "0"
+   },
+   {
+    "depth": 7,
+    "digit": 0,
+    "digit_prob": 0.9459057450294495,
+    "digit_mass": 0.9937489281437593,
+    "top_token": "0"
+   },
+   {
+    "depth": 8,
+    "digit": 0,
+    "digit_prob": 0.939548134803772,
+    "digit_mass": 0.9922608492270228,
+    "top_token": "0"
+   }
+  ],
+  "rattle": [
+   59.5,
+   52.25,
+   50.0,
+   48.5,
+   48.5,
+   47.5,
+   47.75
+  ],
+  "seq_len": 169,
+  "gold": 0,
+  "L": 8,
+  "no_error": true,
+  "q": "Start with 12. Step 1: Subtract 2 -> 10. Step 2: Multiply by 5 -> 50. Step 3: Su"
+ },
+ {
+  "per_depth": [
+   {
+    "depth": 1,
+    "digit": 0,
+    "digit_prob": 0.8399453163146973,
+    "digit_mass": 0.9984584703342989,
+    "top_token": "0"
+   },
+   {
+    "depth": 2,
+    "digit": 0,
+    "digit_prob": 0.8297849297523499,
+    "digit_mass": 0.995682317588944,
+    "top_token": "0"
+   },
+   {
+    "depth": 3,
+    "digit": 0,
+    "digit_prob": 0.8121440410614014,
+    "digit_mass": 0.9912995974300429,
+    "top_token": "0"
+   },
+   {
+    "depth": 4,
+    "digit": 0,
+    "digit_prob": 0.7979254126548767,
+    "digit_mass": 0.9862914694240317,
+    "top_token": "0"
+   },
+   {
+    "depth": 5,
+    "digit": 0,
+    "digit_prob": 0.7819952964782715,
+    "digit_mass": 0.980130395735614,
+    "top_token": "0"
+   },
+   {
+    "depth": 6,
+    "digit": 0,
+    "digit_prob": 0.7761348485946655,
+    "digit_mass": 0.9743334241793491,
+    "top_token": "0"
+   },
+   {
+    "depth": 7,
+    "digit": 0,
+    "digit_prob": 0.7552182078361511,
+    "digit_mass": 0.9660025583580136,
+    "top_token": "0"
+   },
+   {
+    "depth": 8,
+    "digit": 0,
+    "digit_prob": 0.7487446069717407,
+    "digit_mass": 0.9593727756291628,
+    "top_token": "0"
+   }
+  ],
+  "rattle": [
+   57.75,
+   55.75,
+   52.5,
+   50.0,
+   48.25,
+   48.0,
+   47.75
+  ],
+  "seq_len": 169,
+  "gold": 0,
+  "L": 8,
+  "no_error": true,
+  "q": "Start with 9. Step 1: Add 34 -> 43. Step 2: Add 5 -> 48. Step 3: Add 9 -> 57. St"
+ },
+ {
+  "per_depth": [
+   {
+    "depth": 1,
+    "digit": 0,
+    "digit_prob": 0.8749319911003113,
+    "digit_mass": 0.9974872533348389,
+    "top_token": "0"
+   },
+   {
+    "depth": 2,
+    "digit": 0,
+    "digit_prob": 0.8585445880889893,
+    "digit_mass": 0.9942695755744353,
+    "top_token": "0"
+   },
+   {
+    "depth": 3,
+    "digit": 0,
+    "digit_prob": 0.8382630348205566,
+    "digit_mass": 0.9895863566780463,
+    "top_token": "0"
+   },
+   {
+    "depth": 4,
+    "digit": 0,
+    "digit_prob": 0.8283088803291321,
+    "digit_mass": 0.985070705297403,
+    "top_token": "0"
+   },
+   {
+    "depth": 5,
+    "digit": 0,
+    "digit_prob": 0.8156428933143616,
+    "digit_mass": 0.9789602272212505,
+    "top_token": "0"
+   },
+   {
+    "depth": 6,
+    "digit": 0,
+    "digit_prob": 0.8022779822349548,
+    "digit_mass": 0.9723669737577438,
+    "top_token": "0"
+   },
+   {
+    "depth": 7,
+    "digit": 0,
+    "digit_prob": 0.7945477366447449,
+    "digit_mass": 0.9656359109794721,
+    "top_token": "0"
+   },
+   {
+    "depth": 8,
+    "digit": 0,
+    "digit_prob": 0.7770609855651855,
+    "digit_mass": 0.9577770307660103,
+    "top_token": "0"
+   }
+  ],
+  "rattle": [
+   64.5,
+   59.5,
+   55.5,
+   54.0,
+   52.0,
+   51.0,
+   50.0
+  ],
+  "seq_len": 170,
+  "gold": 0,
+  "L": 8,
+  "no_error": true,
+  "q": "Start with 35. Step 1: Subtract 15 -> 20. Step 2: Add 1 -> 21. Step 3: Multiply "
+ },
+ {
+  "per_depth": [
+   {
+    "depth": 1,
+    "digit": 3,
+    "digit_prob": 0.9976636171340942,
+    "digit_mass": 0.9997343094994449,
+    "top_token": "3"
+   },
+   {
+    "depth": 2,
+    "digit": 3,
+    "digit_prob": 0.9749882817268372,
+    "digit_mass": 0.981893918786227,
+    "top_token": "3"
+   },
+   {
+    "depth": 3,
+    "digit": 3,
+    "digit_prob": 0.8436973094940186,
+    "digit_mass": 0.8547691597705125,
+    "top_token": "3"
+   },
+   {
+    "depth": 4,
+    "digit": 3,
+    "digit_prob": 0.6187139749526978,
+    "digit_mass": 0.6320286016270984,
+    "top_token": "3"
+   },
+   {
+    "depth": 5,
+    "digit": 3,
+    "digit_prob": 0.43161413073539734,
+    "digit_mass": 0.4449917076744896,
+    "top_token": "3"
+   },
+   {
+    "depth": 6,
+    "digit": 3,
+    "digit_prob": 0.305561363697052,
+    "digit_mass": 0.3187444199938909,
+    "top_token": "3"
+   },
+   {
+    "depth": 7,
+    "digit": 3,
+    "digit_prob": 0.21880650520324707,
+    "digit_mass": 0.23113856909549213,
+    "top_token": "3"
+   },
+   {
+    "depth": 8,
+    "digit": 3,
+    "digit_prob": 0.17680804431438446,
+    "digit_mass": 0.1887247264276084,
+    "top_token": "3"
+   }
+  ],
+  "rattle": [
+   102.0,
+   91.0,
+   80.5,
+   72.0,
+   66.0,
+   66.5,
+   61.0
+  ],
+  "seq_len": 179,
+  "gold": 3,
+  "L": 8,
+  "no_error": false,
+  "q": "Start with 31. Step 1: Add 17 -> 48. Step 2: Multiply by 5 -> 240. Step 3: Subtr"
+ },
+ {
+  "per_depth": [
+   {
+    "depth": 1,
+    "digit": 6,
+    "digit_prob": 0.9792002439498901,
+    "digit_mass": 0.9999140563268156,
+    "top_token": "6"
+   },
+   {
+    "depth": 2,
+    "digit": 6,
+    "digit_prob": 0.9852863550186157,
+    "digit_mass": 0.999696843122365,
+    "top_token": "6"
+   },
+   {
+    "depth": 3,
+    "digit": 6,
+    "digit_prob": 0.9852293133735657,
+    "digit_mass": 0.9994501714536455,
+    "top_token": "6"
+   },
+   {
+    "depth": 4,
+    "digit": 6,
+    "digit_prob": 0.9860914349555969,
+    "digit_mass": 0.9993256469824701,
+    "top_token": "6"
+   },
+   {
+    "depth": 5,
+    "digit": 6,
+    "digit_prob": 0.9869315028190613,
+    "digit_mass": 0.9991997607721714,
+    "top_token": "6"
+   },
+   {
+    "depth": 6,
+    "digit": 6,
+    "digit_prob": 0.9865955710411072,
+    "digit_mass": 0.9990481425265898,
+    "top_token": "6"
+   },
+   {
+    "depth": 7,
+    "digit": 6,
+    "digit_prob": 0.9859397411346436,
+    "digit_mass": 0.9988550355992629,
+    "top_token": "6"
+   },
+   {
+    "depth": 8,
+    "digit": 6,
+    "digit_prob": 0.9849087595939636,
+    "digit_mass": 0.9985993261652766,
+    "top_token": "6"
+   }
+  ],
+  "rattle": [
+   98.5,
+   92.0,
+   85.5,
+   86.5,
+   85.0,
+   85.0,
+   84.5
+  ],
+  "seq_len": 182,
+  "gold": 6,
+  "L": 8,
+  "no_error": false,
+  "q": "Start with 44. Step 1: Multiply by 3 -> 132. Step 2: Multiply by 5 -> 660. Step "
+ },
+ {
+  "per_depth": [
+   {
+    "depth": 1,
+    "digit": 4,
+    "digit_prob": 0.9204491376876831,
+    "digit_mass": 0.9989007802150809,
+    "top_token": "4"
+   },
+   {
+    "depth": 2,
+    "digit": 4,
+    "digit_prob": 0.9179010987281799,
+    "digit_mass": 0.9980247488106215,
+    "top_token": "4"
+   },
+   {
+    "depth": 3,
+    "digit": 4,
+    "digit_prob": 0.8868751525878906,
+    "digit_mass": 0.9974061694460943,
+    "top_token": "4"
+   },
+   {
+    "depth": 4,
+    "digit": 4,
+    "digit_prob": 0.8741927742958069,
+    "digit_mass": 0.9969625322030424,
+    "top_token": "4"
+   },
+   {
+    "depth": 5,
+    "digit": 4,
+    "digit_prob": 0.860309362411499,
+    "digit_mass": 0.9965043762042569,
+    "top_token": "4"
+   },
+   {
+    "depth": 6,
+    "digit": 4,
+    "digit_prob": 0.859795868396759,
+    "digit_mass": 0.9959892680547,
+    "top_token": "4"
+   },
+   {
+    "depth": 7,
+    "digit": 4,
+    "digit_prob": 0.8436044454574585,
+    "digit_mass": 0.9948360088467325,
+    "top_token": "4"
+   },
+   {
+    "depth": 8,
+    "digit": 4,
+    "digit_prob": 0.8267711997032166,
+    "digit_mass": 0.9941263145049106,
+    "top_token": "4"
+   }
+  ],
+  "rattle": [
+   132.0,
+   124.0,
+   115.5,
+   107.5,
+   103.0,
+   100.5,
+   95.5
+  ],
+  "seq_len": 183,
+  "gold": 4,
+  "L": 8,
+  "no_error": false,
+  "q": "Start with 38. Step 1: Add 14 -> 52. Step 2: Multiply by 5 -> 260. Step 3: Multi"
+ },
+ {
+  "per_depth": [
+   {
+    "depth": 1,
+    "digit": 2,
+    "digit_prob": 0.7237949371337891,
+    "digit_mass": 0.99870298704991,
+    "top_token": "2"
+   },
+   {
+    "depth": 2,
+    "digit": 2,
+    "digit_prob": 0.7835776805877686,
+    "digit_mass": 0.9973604250881181,
+    "top_token": "2"
+   },
+   {
+    "depth": 3,
+    "digit": 2,
+    "digit_prob": 0.7922465801239014,
+    "digit_mass": 0.9961604401469231,
+    "top_token": "2"
+   },
+   {
+    "depth": 4,
+    "digit": 2,
+    "digit_prob": 0.7745407819747925,
+    "digit_mass": 0.9945081307414512,
+    "top_token": "2"
+   },
+   {
+    "depth": 5,
+    "digit": 2,
+    "digit_prob": 0.7712806463241577,
+    "digit_mass": 0.9928982334895409,
+    "top_token": "2"
+   },
+   {
+    "depth": 6,
+    "digit": 2,
+    "digit_prob": 0.7584227323532104,
+    "digit_mass": 0.9904109011877154,
+    "top_token": "2"
+   },
+   {
+    "depth": 7,
+    "digit": 2,
+    "digit_prob": 0.7399917840957642,
+    "digit_mass": 0.9877934880460089,
+    "top_token": "2"
+   },
+   {
+    "depth": 8,
+    "digit": 2,
+    "digit_prob": 0.7496102452278137,
+    "digit_mass": 0.9860453152723494,
+    "top_token": "2"
+   }
+  ],
+  "rattle": [
+   94.0,
+   78.5,
+   71.0,
+   66.5,
+   62.75,
+   62.0,
+   59.5
+  ],
+  "seq_len": 175,
+  "gold": 2,
+  "L": 8,
+  "no_error": false,
+  "q": "Start with 12. Step 1: Add 39 -> 51. Step 2: Add 13 -> 62. Step 3: Add 8 -> 72. "
+ },
+ {
+  "per_depth": [
+   {
+    "depth": 1,
+    "digit": 2,
+    "digit_prob": 0.8791260719299316,
+    "digit_mass": 0.9998295723689807,
+    "top_token": "2"
+   },
+   {
+    "depth": 2,
+    "digit": 2,
+    "digit_prob": 0.9033854603767395,
+    "digit_mass": 0.999559429207693,
+    "top_token": "2"
+   },
+   {
+    "depth": 3,
+    "digit": 2,
+    "digit_prob": 0.8916211724281311,
+    "digit_mass": 0.9990732020078212,
+    "top_token": "2"
+   },
+   {
+    "depth": 4,
+    "digit": 2,
+    "digit_prob": 0.8783282041549683,
+    "digit_mass": 0.998302166754911,
+    "top_token": "2"
+   },
+   {
+    "depth": 5,
+    "digit": 2,
+    "digit_prob": 0.8900178670883179,
+    "digit_mass": 0.9973650075389742,
+    "top_token": "2"
+   },
+   {
+    "depth": 6,
+    "digit": 2,
+    "digit_prob": 0.8877579569816589,
+    "digit_mass": 0.995020128933902,
+    "top_token": "2"
+   },
+   {
+    "depth": 7,
+    "digit": 2,
+    "digit_prob": 0.9058607220649719,
+    "digit_mass": 0.9913439008760179,
+    "top_token": "2"
+   },
+   {
+    "depth": 8,
+    "digit": 2,
+    "digit_prob": 0.8939400911331177,
+    "digit_mass": 0.978530890577531,
+    "top_token": "2"
+   }
+  ],
+  "rattle": [
+   98.5,
+   95.0,
+   93.5,
+   97.0,
+   101.5,
+   108.5,
+   117.5
+  ],
+  "seq_len": 173,
+  "gold": 2,
+  "L": 8,
+  "no_error": false,
+  "q": "Start with 7. Step 1: Multiply by 2 -> 14. Step 2: Multiply by 5 -> 72. Step 3: "
+ },
+ {
+  "per_depth": [
+   {
+    "depth": 1,
+    "digit": 1,
+    "digit_prob": 0.9981344938278198,
+    "digit_mass": 0.9993977044014173,
+    "top_token": "1"
+   },
+   {
+    "depth": 2,
+    "digit": 1,
+    "digit_prob": 0.9983972907066345,
+    "digit_mass": 0.9989606070248556,
+    "top_token": "1"
+   },
+   {
+    "depth": 3,
+    "digit": 1,
+    "digit_prob": 0.9970940351486206,
+    "digit_mass": 0.9977591020278851,
+    "top_token": "1"
+   },
+   {
+    "depth": 4,
+    "digit": 1,
+    "digit_prob": 0.9935500621795654,
+    "digit_mass": 0.9945060180452856,
+    "top_token": "1"
+   },
+   {
+    "depth": 5,
+    "digit": 1,
+    "digit_prob": 0.9876343607902527,
+    "digit_mass": 0.9888589093134215,
+    "top_token": "1"
+   },
+   {
+    "depth": 6,
+    "digit": 1,
+    "digit_prob": 0.9751582741737366,
+    "digit_mass": 0.9767143499921076,
+    "top_token": "1"
+   },
+   {
+    "depth": 7,
+    "digit": 1,
+    "digit_prob": 0.9442926049232483,
+    "digit_mass": 0.9462335919779434,
+    "top_token": "1"
+   },
+   {
+    "depth": 8,
+    "digit": 1,
+    "digit_prob": 0.854780375957489,
+    "digit_mass": 0.857241095865902,
+    "top_token": "1"
+   }
+  ],
+  "rattle": [
+   85.5,
+   78.0,
+   76.0,
+   75.5,
+   79.0,
+   82.5,
+   89.5
+  ],
+  "seq_len": 183,
+  "gold": 1,
+  "L": 8,
+  "no_error": false,
+  "q": "Start with 29. Step 1: Multiply by 5 -> 142. Step 2: Add 26 -> 171. Step 3: Mult"
+ },
+ {
+  "per_depth": [
+   {
+    "depth": 1,
+    "digit": 8,
+    "digit_prob": 0.9196571111679077,
+    "digit_mass": 0.9999429284471262,
+    "top_token": "8"
+   },
+   {
+    "depth": 2,
+    "digit": 8,
+    "digit_prob": 0.9480240941047668,
+    "digit_mass": 0.9999254641952575,
+    "top_token": "8"
+   },
+   {
+    "depth": 3,
+    "digit": 8,
+    "digit_prob": 0.9458444118499756,
+    "digit_mass": 0.9998643433173129,
+    "top_token": "8"
+   },
+   {
+    "depth": 4,
+    "digit": 8,
+    "digit_prob": 0.949649453163147,
+    "digit_mass": 0.9998106805942371,
+    "top_token": "8"
+   },
+   {
+    "depth": 5,
+    "digit": 8,
+    "digit_prob": 0.9420351386070251,
+    "digit_mass": 0.9997000073435629,
+    "top_token": "8"
+   },
+   {
+    "depth": 6,
+    "digit": 8,
+    "digit_prob": 0.9417266249656677,
+    "digit_mass": 0.9995646909683273,
+    "top_token": "8"
+   },
+   {
+    "depth": 7,
+    "digit": 8,
+    "digit_prob": 0.9393739104270935,
+    "digit_mass": 0.9993164715488092,
+    "top_token": "8"
+   },
+   {
+    "depth": 8,
+    "digit": 8,
+    "digit_prob": 0.9373074173927307,
+    "digit_mass": 0.9989836983113491,
+    "top_token": "8"
+   }
+  ],
+  "rattle": [
+   111.0,
+   113.5,
+   113.5,
+   116.5,
+   118.0,
+   120.5,
+   124.0
+  ],
+  "seq_len": 174,
+  "gold": 8,
+  "L": 8,
+  "no_error": false,
+  "q": "Start with 42. Step 1: Multiply by 3 -> 126. Step 2: Subtract 6 -> 120. Step 3: "
+ },
+ {
+  "per_depth": [
+   {
+    "depth": 1,
+    "digit": 6,
+    "digit_prob": 0.9578344821929932,
+    "digit_mass": 0.9999167175847106,
+    "top_token": "6"
+   },
+   {
+    "depth": 2,
+    "digit": 6,
+    "digit_prob": 0.9489542841911316,
+    "digit_mass": 0.9995051629957743,
+    "top_token": "6"
+   },
+   {
+    "depth": 3,
+    "digit": 6,
+    "digit_prob": 0.952566385269165,
+    "digit_mass": 0.9989890231699974,
+    "top_token": "6"
+   },
+   {
+    "depth": 4,
+    "digit": 6,
+    "digit_prob": 0.9601761698722839,
+    "digit_mass": 0.9986359631475352,
+    "top_token": "6"
+   },
+   {
+    "depth": 5,
+    "digit": 6,
+    "digit_prob": 0.9680478572845459,
+    "digit_mass": 0.998449020600674,
+    "top_token": "6"
+   },
+   {
+    "depth": 6,
+    "digit": 6,
+    "digit_prob": 0.9728066325187683,
+    "digit_mass": 0.9982692894645879,
+    "top_token": "6"
+   },
+   {
+    "depth": 7,
+    "digit": 6,
+    "digit_prob": 0.9776912927627563,
+    "digit_mass": 0.998081364457903,
+    "top_token": "6"
+   },
+   {
+    "depth": 8,
+    "digit": 6,
+    "digit_prob": 0.9806483387947083,
+    "digit_mass": 0.9978671873941494,
+    "top_token": "6"
+   }
+  ],
+  "rattle": [
+   105.5,
+   101.0,
+   95.5,
+   93.0,
+   90.5,
+   91.0,
+   91.0
+  ],
+  "seq_len": 186,
+  "gold": 6,
+  "L": 8,
+  "no_error": false,
+  "q": "Start with 14. Step 1: Multiply by 5 -> 70. Step 2: Multiply by 5 -> 350. Step 3"
+ },
+ {
+  "per_depth": [
+   {
+    "depth": 1,
+    "digit": 6,
+    "digit_prob": 0.9991888403892517,
+    "digit_mass": 0.9999921960079519,
+    "top_token": "6"
+   },
+   {
+    "depth": 2,
+    "digit": 6,
+    "digit_prob": 0.9991820454597473,
+    "digit_mass": 0.9999804269750712,
+    "top_token": "6"
+   },
+   {
+    "depth": 3,
+    "digit": 6,
+    "digit_prob": 0.9990754127502441,
+    "digit_mass": 0.9999730679587628,
+    "top_token": "6"
+   },
+   {
+    "depth": 4,
+    "digit": 6,
+    "digit_prob": 0.9988866448402405,
+    "digit_mass": 0.9999652449118912,
+    "top_token": "6"
+   },
+   {
+    "depth": 5,
+    "digit": 6,
+    "digit_prob": 0.9987754225730896,
+    "digit_mass": 0.9999561571248705,
+    "top_token": "6"
+   },
+   {
+    "depth": 6,
+    "digit": 6,
+    "digit_prob": 0.9986822009086609,
+    "digit_mass": 0.999951457888983,
+    "top_token": "6"
+   },
+   {
+    "depth": 7,
+    "digit": 6,
+    "digit_prob": 0.9985532164573669,
+    "digit_mass": 0.9999373734835899,
+    "top_token": "6"
+   },
+   {
+    "depth": 8,
+    "digit": 6,
+    "digit_prob": 0.9984083771705627,
+    "digit_mass": 0.9999193349026427,
+    "top_token": "6"
+   }
+  ],
+  "rattle": [
+   110.0,
+   109.0,
+   107.5,
+   108.5,
+   113.0,
+   116.0,
+   118.5
+  ],
+  "seq_len": 173,
+  "gold": 6,
+  "L": 8,
+  "no_error": false,
+  "q": "Start with 8. Step 1: Add 9 -> 17. Step 2: Add 19 -> 36. Step 3: Multiply by 4 -"
+ },
+ {
+  "per_depth": [
+   {
+    "depth": 1,
+    "digit": 4,
+    "digit_prob": 0.9994111061096191,
+    "digit_mass": 0.9999152811361682,
+    "top_token": "4"
+   },
+   {
+    "depth": 2,
+    "digit": 4,
+    "digit_prob": 0.9995187520980835,
+    "digit_mass": 0.9999349172121583,
+    "top_token": "4"
+   },
+   {
+    "depth": 3,
+    "digit": 4,
+    "digit_prob": 0.9993403553962708,
+    "digit_mass": 0.9999293728543535,
+    "top_token": "4"
+   },
+   {
+    "depth": 4,
+    "digit": 4,
+    "digit_prob": 0.9991311430931091,
+    "digit_mass": 0.9999028223109576,
+    "top_token": "4"
+   },
+   {
+    "depth": 5,
+    "digit": 4,
+    "digit_prob": 0.9988112449645996,
+    "digit_mass": 0.9998437983038571,
+    "top_token": "4"
+   },
+   {
+    "depth": 6,
+    "digit": 4,
+    "digit_prob": 0.9985693693161011,
+    "digit_mass": 0.9997705207131276,
+    "top_token": "4"
+   },
+   {
+    "depth": 7,
+    "digit": 4,
+    "digit_prob": 0.9980385899543762,
+    "digit_mass": 0.9996117108339604,
+    "top_token": "4"
+   },
+   {
+    "depth": 8,
+    "digit": 4,
+    "digit_prob": 0.9976435303688049,
+    "digit_mass": 0.999410966535379,
+    "top_token": "4"
+   }
+  ],
+  "rattle": [
+   135.0,
+   124.5,
+   116.5,
+   109.5,
+   103.5,
+   99.0,
+   94.5
+  ],
+  "seq_len": 170,
+  "gold": 4,
+  "L": 8,
+  "no_error": false,
+  "q": "Start with 17. Step 1: Subtract 16 -> 1. Step 2: Add 4 -> 5. Step 3: Multiply by"
+ }
+]
